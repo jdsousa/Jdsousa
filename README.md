@@ -1,16 +1,17 @@
-## Hi there 👋
+# Academic presentation of João Dinis de Sousa
 
-<!--
-**jdsousa/Jdsousa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+This repository is made simply to list my academic work, mainly my publications in journals, preprints, and conference presentations.  
 
-Here are some ideas to get you started:
+The list of publications can be found in the file [MyPublications.pdf](MyPublications.pdf), stored in the root of this repository. It is updated up to 2026.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I just add here my affiliation and contacts.  
+
+
+Sousa, João Dinis de <sup>1,2</sup>
+
+**1** Clinical and Epidemiological Virology, Department of Microbiology and Immunology, Rega Institute for Medical Research, KU Leuven, Leuven, Belgium  
+
+**2** Global Health and Tropical Medicine (GHTM), Unidade de Microbiologia Médica, Instituto de Higiene e Medicina Tropical, Universidade Nova de Lisboa, Lisbon, Portugal  
+
+ORCID: <https://orcid.org/0000-0002-7604-3109>
+
