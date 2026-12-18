@@ -2,7 +2,7 @@
 
 This repository is made simply to list my academic work, mainly my publications in journals, preprints, and conference presentations.  
 
-The list of publications can be found in the file [MyPublications.pdf](MyPublications.pdf), stored in the root of this repository. It is updated up to 2026.  
+The list of publications can be found in the file [SousaJD_Publications.pdf](SousaJD_Publications.pdf), stored in the root of this repository. It is updated up to 2026.  
 
 I just add here my affiliation and contacts.  
 
